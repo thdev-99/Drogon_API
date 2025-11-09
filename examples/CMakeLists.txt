@@ -1,7 +1,8 @@
 link_libraries(${PROJECT_NAME})
 
 set(benchmark_sources benchmark/BenchmarkCtrl.cc benchmark/JsonCtrl.cc
-                      benchmark/main.cc)
+                      benchmark/main.cc
+        hello.cpp)
 
 add_executable(client client_example/main.cc)
 add_executable(websocket_client websocket_client/WebSocketClient.cc)
