@@ -6,11 +6,11 @@
 
     <description>Drogon: A C++14/17/20 based HTTP web application framework running on Linux/macOS/Unix/Windows.</description>
 
-    <maintainer email="antao2002@gmail.com">An Tao</maintainer>
+    <maintainer email="devx99.vm@protonmail.com">Dev</maintainer>
 
     <license>MIT</license>
 
-    <url type="repository">https://github.com/drogonframework/drogon</url>
+    <url type="repository">https://github.com/devx-99/Drogon_API</url>
 
     <author email="antao2002@gmail.com">An Tao</author>
 
